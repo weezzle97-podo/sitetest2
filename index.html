@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>(가상) 행정정보 통합관리 기본법 검색</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>(가상) 행정정보 통합관리 기본법</h1>
+      <p class="subtitle">[시행 2026. 7. 1.] [법률 제99999호, 2026. 6. 1., 가상 제정]</p>
+      
+      <!-- 검색 영역 -->
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="조항, 제목 또는 본문 검색어를 입력하세요...">
+      </div>
+      
+      <!-- 결과 개수 표시 영역 -->
+      <div class="result-count">
+        전체 <span id="countNumber">0</span>개의 조항이 표시 중입니다.
+      </div>
+    </header>
+
+    <!-- 카드 목록 영역 -->
+    <main class="card-grid" id="cardContainer">
+      <!-- JavaScript를 통해 카드 엘리먼트가 동적으로 생성됩니다. -->
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
